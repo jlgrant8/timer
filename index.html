@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Time Blocks">
+  <title>Time Blocks</title>
+  <link rel="apple-touch-icon" id="icon">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <section id="timer">
+      <div id="now"></div>
+      <div id="clock" role="timer"></div>
+      <div id="bar"><div id="fill"></div></div>
+      <div class="row">
+        <button class="main grow" id="go" style="text-align:center">Start</button>
+        <button id="skip">Skip</button>
+        <button id="reset">Reset</button>
+      </div>
+      <div id="next"></div>
+      <label class="auto"><input type="checkbox" id="auto" style="min-height:0">Start the next block automatically</label>
+    </section>
+
+    <h2>Today I want to finish</h2>
+    <form class="row" id="add"><input class="grow" id="new" placeholder="Write Essay 1" aria-label="New task"><button class="main">Add</button></form>
+    <div id="today"></div>
+
+    <h2>Timed blocks</h2>
+    <p id="programTitle" class="soft" style="margin:-8px 0 10px;font-size:.9rem;font-style:italic" hidden></p>
+    <div id="blocks"></div>
+    <div class="row" style="justify-content:space-between">
+      <button id="addBlock">Add a block</button>
+      <button id="resetBlocks">Reset blocks</button>
+    </div>
+
+    <h2>Completed</h2>
+    <div id="done"></div>
+
+    <h2>Saved programs</h2>
+    <form class="row" id="saveProgram">
+      <input class="grow" id="programName" placeholder="Morning exercises" aria-label="Program name">
+      <button class="main">Save blocks</button>
+    </form>
+    <label class="row"><input type="checkbox" id="repeat" style="min-height:0"> Repeat after the last block</label>
+    <div id="programs"></div>
+  </main>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
